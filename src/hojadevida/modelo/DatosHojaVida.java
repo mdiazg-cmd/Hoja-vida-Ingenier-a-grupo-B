@@ -17,12 +17,12 @@ public class DatosHojaVida {
     private String[] habilidadesBlandas = {"Trabajo en equipo y resolucion de problemas ", "Comunicación acertiva ", "Resolución de problemas"};
     private String idiomas = "Español - Nativo\nEnglish - Básico (B2)";
     //--------------------------------------------------------------segundo commit//
-    private String perfil = "Escribe aquí 2-3 oraciones sobre ti, tus intereses y objetivos profesionales.";
-    private String experiencia = "2024-2025\n[Cargo] - [Empresa]\n[Ciudad]";
-    private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
+    private String perfil = "estudiante de informatica, le gusta la laectura,sueña con viajar y ser feliz";
+    private String experiencia = "2024-2025\n[estudiante] - [univesidad coleguio mayor del cauca]\n[popayan]";
+    private String educacion = "2020-2025\n[ingenieria informatica] - [coleguio mayor del cauca]\n[popayan]";
     private String[] areasInteres = {"Estructura de Datos", "Algoritmos", "Ingeniería de Software"};
-    private String proyectos = "• [Nombre del proyecto] - [Breve descripción]";
-    // =================================================
+    private String proyectos = "• [arduinos ] - [calcular datos por panles solares]";
+    // =================================================tercer commit//
 
     public String getNombre() { return nombre; }
     public void setNombre(String nombre) { this.nombre = nombre; }
