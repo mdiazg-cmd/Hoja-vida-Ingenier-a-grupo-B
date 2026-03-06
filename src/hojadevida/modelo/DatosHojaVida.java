@@ -12,10 +12,11 @@ public class DatosHojaVida {
     private String telefono = "+573006317307";
     private String email = "m.diazg@unimayor.edu.co";
     private String github = "github.com/mabeldiaz";
-    //----------------------------------------------------------------//
-    private String[] habilidadesTecnicas = {"Java", "Git y GitHub", "Programación", "Estructura de Datos"};
-    private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas"};
+    //----------------------------------------------------------------primer commit//
+    private String[] habilidadesTecnicas = {"Java", "Git y GitHub", "Programación"};
+    private String[] habilidadesBlandas = {"Trabajo en equipo y resolucion de problemas ", "Comunicación acertiva ", "Resolución de problemas"};
     private String idiomas = "Español - Nativo\nEnglish - Básico (B2)";
+    //--------------------------------------------------------------segundo commit//
     private String perfil = "Escribe aquí 2-3 oraciones sobre ti, tus intereses y objetivos profesionales.";
     private String experiencia = "2024-2025\n[Cargo] - [Empresa]\n[Ciudad]";
     private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
